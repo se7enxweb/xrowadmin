@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/xrowadmin",
     "description": "Administrator and developer tools for Exponential: switch to another user, run SQL, test mail and SOAP, check the system and Solr, move and swap nodes, plus maintenance scripts and cronjob parts.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential-extension",
@@ -44,12 +44,13 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/exponential-legacy-installer": "^2.0"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "se7enxweb/ezfind": "The Solr test view (admin/solrcheck) sends its queries through eZ Find."
     },
     "extra": {
+        "exponential-extension-name": "xrowadmin",
         "ezpublish-legacy-extension-name": "xrowadmin",
         "installer-name": "xrowadmin"
     }
