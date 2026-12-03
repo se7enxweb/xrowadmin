@@ -352,3 +352,5 @@ first as "eZAdmin" for eZ Publish, the PHP content management system that its cr
 about 18 years. It was published as `xrow/xrowadmin-ls`. 7x maintains it for Exponential.
 
 The screenshots in `doc/screenshots/` show older versions of the tools.
+
+**Official status:** Officially Approved for Exponential 6.

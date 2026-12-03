@@ -50,6 +50,7 @@
         "se7enxweb/ezfind": "The Solr test view (admin/solrcheck) sends its queries through eZ Find."
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "xrowadmin",
         "ezpublish-legacy-extension-name": "xrowadmin",
         "installer-name": "xrowadmin"
